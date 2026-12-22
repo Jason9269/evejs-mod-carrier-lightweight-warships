@@ -5,7 +5,7 @@
     "name": "月月水火木金金"
   },
   "category": "舰船",
-  "changelog": "修复了一些bug",
+  "changelog": "更新了一些bug，更新了一些模型，更新了一个涂装",
   "conflicts": [],
   "delisted": false,
   "description": "突击航母、战术航母、轻量化战舰及其配套装备与技能、轻量化战舰机库与操作界面的综合注入",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships/releases/download/v0.91/carrier-lightweight-warships-0.91.zip"
+      "url": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships/releases/download/v0.92/carrier-lightweight-warships-0.92.zip"
     }
   ],
   "evejsVersions": [
@@ -30,8 +30,8 @@
   ],
   "repo": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships",
   "requiresRestart": true,
-  "sha256": "47459e835ea07ab28023ed527a2e8b2349b09692e2be9994112c8ff7237737dc",
-  "sizeBytes": 261869035,
+  "sha256": "cf351ecd3cef180ed7396615e56cf17ecfcdc889af16db6a803bfc8458e46b71",
+  "sizeBytes": 261869037,
   "tags": [
     "航母",
     "轻量化战舰",
@@ -39,5 +39,5 @@
     "机库",
     "内容"
   ],
-  "version": "0.91"
+  "version": "0.92"
 }
