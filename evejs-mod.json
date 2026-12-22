@@ -1,0 +1,43 @@
+{
+  "author": {
+    "id": "au-mxm2nvqyiy6a",
+    "keyId": "f377577102f4",
+    "name": "月月水火木金金"
+  },
+  "category": "玩法",
+  "changelog": "新舰船：\n1、突击航母：搭载轻量化护卫舰和驱逐舰，使用炮船机制，没有舰载机的伤害惩罚。\n阿斯塔特级，妄言者级，森蚺级，瓦沙克级，能使用诱导力场，有各自的独立加成，能使用突击航母模块极大增强战斗力，代价是无法移动无法跃迁。\n2、战术航母：能装轻量化巡洋和战巡，同时轻量化护卫舰和轻量化驱逐舰搭载数量更多。\n启用模块后几乎免疫电子战，代价是无法移动无法跃迁。同配置肉度约为原版大航2倍，输出2倍，但打非旗舰目标没有伤害衰减。\n注：因为手游模型面数太低，故使用端游模型换皮\n3、所有轻量化战舰都有正确的编队数量，尾迹与引擎光效与普通舰船一致。正确的武器炮台，开火效果匹配真实舰船\n新装备：\n1、适配两个新船型的独特战术模块\n2、护卫、驱逐、巡洋、战巡四个吨位不同功能的轻量化战舰\n3、更强的盾扩和装甲板\n4、甲抗主动抗和盾抗反应式全抗（衍生18-衍生20）\n5、全套技能适配\n新涂装：\n1、从手游搬了飞龙级的涂装，渊龙级逐星之律 星铱 歌者，后面会逐渐适配其它船\n\n未来工作目标：\n1、轻量化轻拦、重拦（泡泡船）\n2、轻量化隐轰投弹修复，现在会炸自己\n3、不同衍生等级，不同功能的轻量化战舰，势力轻量化，和电子战轻量化\n4、另外7艘船的逐星之律皮肤，并同步到原版大航小航\n5、手游大航的脉冲波投射器机制",
+  "conflicts": [],
+  "delisted": false,
+  "description": "突击航母、战术航母、轻量化战舰及其配套装备与技能、轻量化战舰机库与操作界面的综合注入模组：启动时向服务端注入源码补丁和 6 张静态表，向市场库补齐上架行，并向客户端注入 ResFiles 资源、resfileindex 与 code.ccp 成员。",
+  "displayName": "突击/战术航母与轻量化战舰",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships/releases/download/v0.9/carrier-lightweight-warships-0.9.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261130.2"
+  ],
+  "featured": false,
+  "highlights": [],
+  "history": [],
+  "id": "carrier-lightweight-warships",
+  "publishedAt": "2026-12-22",
+  "readme": [
+    "- 属性编辑器 `evejs-attribute-editor` 的界面数据（`market-groups.zh.json`、`dogma.js` 分组标签）与 `_local/sde/.../marketGroups.jsonl` 只是工具侧显示调整，不是游戏运行内容，未打包进本模组。\n- 其它模组对同一批服务端文件的追加式补丁（如 `fighter-auto-engage`）不受影响：本模组 slot 100 先应用，追加型模组 slot 420 在其后叠加。\n- 导出版本 0.8 同步了 2026-12-22 线上最终状态并包含全部登录运行时修复补丁；如后续继续修改静态表/客户端资源或 `client/companion.py`，需要重新导出以刷新载荷快照与备份条目。"
+  ],
+  "repo": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships",
+  "requiresRestart": true,
+  "sha256": "9dffdb8d09197f2ca1eba831829ae698d630882a683ddc13db19c2fcf01f965a",
+  "sizeBytes": 212281664,
+  "tags": [
+    "航母",
+    "轻量化战舰",
+    "舰载机",
+    "机库",
+    "内容"
+  ],
+  "version": "0.9"
+}
