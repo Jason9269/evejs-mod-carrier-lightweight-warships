@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships/releases/download/v0.953/carrier-lightweight-warships-0.953.zip"
+      "url": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships/releases/download/v0.9/carrier-lightweight-warships-0.9.zip"
     }
   ],
   "evejsVersions": [
@@ -30,8 +30,8 @@
   ],
   "repo": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships",
   "requiresRestart": true,
-  "sha256": "246a31cf6c612a1c621693183a3bc96d7091b41c01566b435b38b4a5959a0a80",
-  "sizeBytes": 395205447,
+  "sha256": "0125ff4f74c2129a6fc661267b1839d354c3138a0c81bcc85e616390ed868776",
+  "sizeBytes": 395205443,
   "tags": [
     "航母",
     "轻量化战舰",
@@ -39,5 +39,5 @@
     "机库",
     "内容"
   ],
-  "version": "0.953"
+  "version": "0.9"
 }
